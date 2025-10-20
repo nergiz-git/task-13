@@ -1,0 +1,31 @@
+@media screen and (max-width: 992px) {
+  .none {
+    display: none;
+  }
+
+  .nav-icon {
+    margin-left:5px !important;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .burger {
+    display: none !important;
+  }
+}
+
+@media screen and (max-width: 385px) {
+  .nav-icon {
+    font-size: 16px !important;
+  }
+
+  .logo {
+    width: 100px;
+  }
+}
+
+@media screen and (max-width: 670px) {
+  .slide-1 {
+    margin-top: 70px !important;
+  }
+}
