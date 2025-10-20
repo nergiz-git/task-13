@@ -1,20 +1,18 @@
-
 .text-center {
   text-align: center;
 }
-.text-right{
-   text-align: right;
+.text-right {
+  text-align: right;
 }
 
 .gap-20 {
   gap: 20px;
 }
 
-
 .mt-6 {
   margin-top: 6rem;
 }
-.mr-15{
+.mr-15 {
   margin-right: 15px;
 }
 .flex-col {
@@ -24,10 +22,10 @@
 .justify-center {
   justify-content: center;
 }
-.justify-between{
+.justify-between {
   justify-content: space-between;
 }
-.align-center{
+.align-center {
   align-items: center;
 }
 .row {
@@ -53,7 +51,7 @@
   margin-top: 3rem;
 }
 
-.mt-2{
+.mt-2 {
   margin-top: 2rem;
 }
 .mb-1 {
@@ -67,10 +65,10 @@
   margin-left: auto;
   margin-right: auto;
 }
-.padding{
+.padding {
   padding: 0 15px 10px;
 }
-.rel{
+.rel {
   position: relative;
 }
 
